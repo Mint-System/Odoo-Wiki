@@ -1,5 +1,5 @@
 ---
-commit_ref: fb5bf6d562f58e453aa680bbe17dc30f47d0dfdf
+commit_ref: b1f77c8f8637fcc1e6041e98a0b867e45738f15f
 title: "Move set and get frontmatter functions to taskfile"
 author: "Janik von Rotz <login@janikvonrotz.ch>"
 action: implement
