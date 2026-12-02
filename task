@@ -2,18 +2,7 @@
 # Usage: https://taskfile.build/usage/
 set -e
 
-if [[ -f ".env" ]]; then
-    # shellcheck source=/dev/null
-    source ".env"
-fi
-
 help-table() {
-    echo
-    echo "task <command> [options]"
-    echo
-    echo "commands:"
-    echo
-
     local -a rows
     local max_cmd=7 max_opt=6 max_desc=11
 
@@ -45,12 +34,42 @@ help-table() {
         "$max_opt" "$(printf '%*s' "$max_opt" '' | tr ' ' '-')" \
         "$max_desc" "$(printf '%*s' "$max_desc" '' | tr ' ' '-')"
 
+    local first_row=true
     for row in "${rows[@]:1}"; do
         IFS='|' read -r cmd opt desc <<< "$row"
-        printf '| %-*s | %-*s | %-*s |\n' \
-            "$max_cmd" "$cmd" \
-            "$max_opt" "$opt" \
-            "$max_desc" "$desc"
+        if [[ "$cmd" =~ ^===.*===$ ]]; then
+            group_name="${cmd/===/}"
+            group_name="${group_name/===/}"
+
+            if [ "$first_row" = true ]; then
+                first_row=false
+            else
+                printf '|-%*s-|-%*s-|-%*s-|\n' \
+                    "$max_cmd" "$(printf '%*s' "$max_cmd" '' | tr ' ' '-')" \
+                    "$max_opt" "$(printf '%*s' "$max_opt" '' | tr ' ' '-')" \
+                    "$max_desc" "$(printf '%*s' "$max_desc" '' | tr ' ' '-')"
+            fi
+
+            local left_pad=$(( (max_cmd - ${#group_name}) / 2 ))
+            local right_pad=$(( max_cmd - left_pad - ${#group_name} ))
+            printf '| %*s%s%*s | %*s | %*s |\n' \
+                "$left_pad" "" \
+                "$group_name" \
+                "$right_pad" "" \
+                "$max_opt" "" \
+                "$max_desc" ""
+
+            printf '|-%*s-|-%*s-|-%*s-|\n' \
+                "$max_cmd" "$(printf '%*s' "$max_cmd" '' | tr ' ' '-')" \
+                "$max_opt" "$(printf '%*s' "$max_opt" '' | tr ' ' '-')" \
+                "$max_desc" "$(printf '%*s' "$max_desc" '' | tr ' ' '-')"
+        else
+            first_row=false
+            printf '| %-*s | %-*s | %-*s |\n' \
+                "$max_cmd" "$cmd" \
+                "$max_opt" "$opt" \
+                "$max_desc" "$desc"
+        fi
     done
 }
 
