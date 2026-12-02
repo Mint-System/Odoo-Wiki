@@ -62,6 +62,7 @@ const repoMap = {
     "Odoo-Apps-Connector",
     "Odoo-Apps-Contract",
     "Odoo-Apps-Data-Analytic",
+    "Odoo-Apps-Helpdesk",
     "Odoo-Apps-HR",
     "Odoo-Apps-Kubernetes",
     "Odoo-Apps-Management-System",
