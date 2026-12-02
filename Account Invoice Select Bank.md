@@ -29,6 +29,6 @@ Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/
 
 ### Bankkonto anhand Währung auswählen
 
-Beim Erstellen einer Rechnung oder beim Wechsel der Währung einer Rechnung, wird das Feld _Empfängerbank_ aktualisiert. Dabei wird die Währung des Bankkonto und der Rechnung berücksichtigt.
+Beim Erstellen einer Rechnung oder beim Wechsel der Währung einer Rechnung wird das Feld _Empfängerbank_ aktualisiert. Dabei wird die Währung des Bankkontos und der Rechnung berücksichtigt.
 
 ![Account Invoice Select Bank](attachments/Account%20Invoice%20Select%20Bank.gif)
