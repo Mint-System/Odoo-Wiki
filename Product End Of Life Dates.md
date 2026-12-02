@@ -8,12 +8,13 @@ prev: ./product
 repo: Mint-System/Odoo-Apps-Product-Attribute
 title: Product End Of Life Dates
 versions:
+  - '19.0'
   - '17.0'
   - '15.0'
 ---
 
 
-# Product Name Sequence
+# Product End Of Life Dates
 
 ![icon_oms_box](attachments/icons_odoo_mint_system.png)
 

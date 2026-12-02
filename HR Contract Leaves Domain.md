@@ -7,6 +7,7 @@ prev: ./hr-holidays
 forge: github.com
 repo: Mint-System/Odoo-Apps-HR
 versions:
+  - '19.0'
   - '18.0'
   - '17.0'
 name: hr_contract_leaves_domain
@@ -23,18 +24,30 @@ Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/
 
 ## Beschreibung
 
-Mit hr_contract wird die Berechnung der Soll-Stunden ("\_get\_expected\_attendances") ohne "Domain" gemacht. Dann wird der Default von nur 'leave' als time_type gebraucht. Für den Anwendungsfall von einer Stunde Feiertag vor einem Feiertag können dann der time_type 'other' und 'attendance' (hinzugefügt in "Resource Attendance Time Type") nicht mehr gebraucht werden, um die Soll-Stunden zu reduzieren.
+Odoo reduziert die Soll-Stunden nur bei Feiertagen und Abwesenheiten mit dem Zeittyp "leave". Dieses Modul reduziert die Soll-Stunden auch bei Feiertagen mit dem Zeittyp "attendance" (hinzugefügt durch das Modul "Resource Attendance Time Type"). Das gilt für die Berechnung der Überstunden.
 
-Dieses Modul ändert die Soll-Stunden Berechnung, damit die Soll-Stunden reduziert werden, wenn der Feiertag den time_type 'leave' oder 'attendance' hat. Der time_type 'other' wird für Abwesenheiten gebraucht, die keine Soll-Stunden reduzieren müssen. Zum Beispiel für Homeoffice-Einträge.
+Der Zeittyp "other" reduziert die Soll-Stunden nicht. Er wird zum Beispiel für Homeoffice verwendet.
+
+!!! warning
+    Hinweis Odoo 17 und älter: Das Modul hängt von `hr_contract` ab und ändert die Soll-Stunden-Berechnung (`_get_expected_attendances`). Hat ein Mitarbeiter keinen gültigen Vertrag, wird die Standardberechnung verwendet. Dann werden Feiertage mit allen Zeittypen berücksichtigt und Homeoffice-Einträge wie unten beschrieben sind nicht möglich.
+
+!!! warning
+    Hinweis Odoo 19: Das Modul `hr_contract` existiert nicht mehr. Verträge sind Teil des Moduls `hr` (Modell `hr.version`). Das Modul hängt von `hr_attendance` ab und ändert zusätzlich die Soll-Stunden der Überstundenregeln. Die Änderung gilt auch für Mitarbeiter ohne Vertrag. Überstunden werden nur berechnet, wenn beim Mitarbeiter ein Überstunden-Regelwerk ("Overtime Ruleset") gesetzt ist.
+
 
 ## Konfiguration
 
-### 1 Stund frei vor Feiertag 
+### 1 Stunde frei vor einem Feiertag
 
-Für einen neuen Feiertag in der Liste der gesetzlichen Feiertage muss die Dauer auf eine Stunde eingerichtet werden, durch Start- und Enddatum. Der time_type muss auf ‘attendance’ gesetzt werden, um einen Unterschied zu machen mit den Standardfeiertagen (mit Type 'leave'). NB: der time_type darf nicht 'other' sein.
+- Erfassen Sie in der Liste der gesetzlichen Feiertage  einen neuen Feiertag.
+- Legen Sie die Dauer via Start- und Enddatum auf eine Stunde fest.
+- Setzen Sie den Zeittyp auf "attendance", damit sich der neue Feiertag von normalen Feiertagen (Typ "leave") unterscheidet. Der Zeittyp darf nicht "other" sein.
 
-### Home Office Einträge
+### Homeoffice
 
-Für einen neuen Feiertag in der Liste der gesetzlichen Feiertage muss die Dauer auf eine Stunde eingerichtet werden, durch Start- und Enddatum. Der time_type muss auf ‘attendance’ gesetzt werden, um einen Unterschied zu machen mit den Standardfeiertagen (mit Type 'leave'). NB: Der time_type darf nicht 'other' sein.
+- Erstellen Sie eine Abwesenheitsart "Homeoffice" mit der Art "Arbeitszeit" (Zeittyp "other").
+- Homeoffice-Abwesenheiten reduzieren die Soll-Stunden nicht. Die erfasste Anwesenheit zählt als Arbeitszeit und nicht als Überstunden.
 
-NB: Wenn ein Mitarbeiter keinen 'gültigen' Vertrag hat, wird die Soll-Stunden-Berechnung gemacht, als ob hr_contract nicht aktiv ist. So werden die Feiertage mit allen time_types in die Berechnung einbezogen und es ist nicht möglich, Home-Office-Einträge zu machen, sowie hier beschrieben ist.
+!!! warning
+    Hinweis Odoo 19: Nach dem Erfassen oder Ändern eines Feiertags für bestehende Anwesenheiten klicken Sie im Überstunden-Regelwerk auf "Regenerate overtimes", um die Überstunden neu zu berechnen.
+
