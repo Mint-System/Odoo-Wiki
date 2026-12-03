@@ -25,4 +25,4 @@ Runboat: <a v-bind:href="`https://runboat.odoo-community.org/builds?repo=${$fron
 
 ## Beschreibung
 
-Der Bereich „Change-Management“ im Ticketformular enthält die Felder, die zur Beschreibung einer Änderung erforderlich sind: Kategorie, Grund, Risiko, Auswirkungen, Implementierungsplan, Rollback-Plan, Testplan sowie das geplante Ausführungsdatum.
+Der Bereich _Change-Management_ im Ticketformular enthält die Felder, die zur Beschreibung einer Änderung erforderlich sind: Kategorie, Grund, Risiko, Auswirkungen, Implementierungsplan, Rollback-Plan, Testplan sowie das geplante Ausführungsdatum.
