@@ -28,4 +28,4 @@ Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/
 
 ### Beschreibung auf Rechnung hinzufügen
 
-Mit dieser Erweiterung erhalten Sie auf Rechnungen _Buchhaltung > Kunden > Rechnungen_ ein zusätzliches Feld _Beschreibung_. Der mehrzeilige Text wird unterhalb des Rechnungstitel angezeigt.
+Mit dieser Erweiterung erhalten Sie auf Rechnungen (_Buchhaltung > Kunden > Rechnungen_) ein zusätzliches Feld _Beschreibung_. Der mehrzeilige Text wird unterhalb des Rechnungstitels angezeigt.

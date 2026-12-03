@@ -23,19 +23,20 @@ Runboat: <a v-bind:href="`https://runboat.odoo-community.org/builds?repo=${$fron
 
 ## Beschreibung
 
-Dieses Modul fügt einen neuen Bericht hinzu unter Projekt -> Berichtswesen -> Projektanalyse.
+Diese Erweiterung fügt einen neuen Bericht hinzu unter _Projekt > Berichtswesen > Projektanalyse_.
 
 Der Bericht zeigt eine Stundenübersicht für Projekte mit folgenden Feldern:
 
-| Feld                                           | Beschreibung                                                                                         |
-| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Geplante Stunden                               | Die gesamte Stundenanzahl aus der Spalte 'Menge' in dem verknüpften Verkaufsauftrag.                 |
-| Freigegebene Stunden                           | Die gesamte Stundenanzahl eingetragen im Feld 'Zugewiesene Zeit' bei der Auftrag für diese Projekte. |
-| Zeiterfassungsstunden                          | Die gesamte Zeiterfassungsstunden für diese Projekte.                                                |
-| Verrechnete Stunden                            | Die gesamte Zeiterfassungsstunden für diese Projekte, die mit einer Rechnung verbunden sind.         |
-| Anteil freigegebene von geplanten Stunden      | Prozentsatz freigegebene von geplanten Stunden                                                       |
-| Anteil Zeiterfassung von freigegebenen Stunden | Prozentsatz Zeiterfassungsstunden von freigegebenen Stunden                                          |
-| Anteil Zeiterfassung von geplanten Stunden     | Prozentsatz Zeiterfassungsstunden von geplanten Stunden                                              |
+| Feld                                           | Beschreibung                                                                                      |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Geplante Stunden                               | Die gesamte Stundenanzahl aus der Spalte 'Menge' in dem verknüpften Verkaufsauftrag.              |
+| Freigegebene Stunden                           | Die gesamte Stundenanzahl eingetragen im Feld 'Zugewiesene Zeit' beim Auftrag für diese Projekte. |
+| Zeiterfassungsstunden                          | Die gesamten Zeiterfassungsstunden für diese Projekte.                                            |
+| Verrechnete Stunden                            | Die gesamten Zeiterfassungsstunden für diese Projekte, die mit einer Rechnung verknüpft sind.     |
+| Anteil freigegebene von geplanten Stunden      | Prozentsatz freigegebene von geplanten Stunden                                                    |
+| Anteil Zeiterfassung von freigegebenen Stunden | Prozentsatz Zeiterfassungsstunden von freigegebenen Stunden                                       |
+| Anteil Zeiterfassung von geplanten Stunden     | Prozentsatz Zeiterfassungsstunden von geplanten Stunden                                           |
+|                                                |                                                                                                   |
 
 
 

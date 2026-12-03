@@ -1,5 +1,5 @@
 ---
-title: Helpdesk Ticket Pure ICT
+title: Helpdesk Ticket PureICT
 description: Change Management relatierte Felder zum Ticket hinzufügen.
 kind: howto
 partner: Mint-System
@@ -7,12 +7,13 @@ prev: ./helpdesk
 forge: github.com
 repo: Mint-System/Odoo-Apps-Helpdesk
 versions:
-  - '17.0'
+  - '19.0'
   - '18.0'
+  - '17.0'
 name: helpdesk_ticket_pureict
 ---
 
-# Helpdesk Ticket Pure ICT
+# Helpdesk Ticket PureICT
 
 ![icon_oms_box](attachments/icons_odoo_mint_system.png)
 
@@ -24,4 +25,4 @@ Runboat: <a v-bind:href="`https://runboat.odoo-community.org/builds?repo=${$fron
 
 ## Beschreibung
 
-Der Bereich „Change-Management“ im Ticketformular enthält die Felder, die zur Beschreibung einer Änderung erforderlich sind: Kategorie, Grund, Risiko, Auswirkungen, Implementierungsplan, Rollback-Plan, Testplan sowie das geplante Ausführungsdatum.
+Der Bereich _Change-Management_ im Ticketformular enthält die Felder, die zur Beschreibung einer Änderung erforderlich sind: Kategorie, Grund, Risiko, Auswirkungen, Implementierungsplan, Rollback-Plan, Testplan sowie das geplante Ausführungsdatum.
