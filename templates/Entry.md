@@ -72,6 +72,7 @@ const repoMap = {
     "Odoo-Apps-Project",
     "Odoo-Apps-Purchase-Workflow",
     "Odoo-Apps-Sale-Workflow",
+    "Odoo-Apps-Sale-Reporting",
     "Odoo-Apps-Server-Tools",
     "Odoo-Apps-Social",
     "Odoo-Apps-Spreadsheet",
