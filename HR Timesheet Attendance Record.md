@@ -1,5 +1,5 @@
 ---
-title: Hr Timesheet Attendance Record
+title: HR Timesheet Attendance Record
 description: Anwesenheitseinträge aus Zeiterfassung erstellen.
 kind: howto
 tags:
