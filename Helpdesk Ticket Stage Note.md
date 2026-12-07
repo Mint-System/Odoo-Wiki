@@ -1,12 +1,13 @@
 ---
 title: Helpdesk Ticket Stage Note
-description: Prompt for a chatter text at specific stage changes.
+description: Fragt beim Phasenwechsel eines Tickets nach einer Notiz.
 kind: howto
 partner: Mint-System
 prev: ./helpdesk
 forge: github.com
 repo: Mint-System/Odoo-Apps-Helpdesk
 versions:
+  - '19.0'
   - '17.0'
 name: helpdesk_ticket_stage_note
 ---
@@ -23,6 +24,8 @@ Runboat: <a v-bind:href="`https://runboat.odoo-community.org/builds?repo=${$fron
 
 ## Beschreibung
 
-Set stages in the customer service team settings at which a dialog should open that contains an open text field.
+Mit dieser Erweiterung lässt sich pro Helpdesk-Team festlegen, bei welchen Phasen eine Begründung nötig ist. Dazu wählt man in den Team-Einstellungen unter _Notiz verlangen_ eine oder mehrere Phasen aus. Wird ein Ticket dieses Teams in eine dieser Phasen gesetzt, öffnet sich ein Dialog zur Eingabe einer Notiz.
 
-The text entered in the field will be posted as a log in the chatter to follow specific stage changes.
+Der Dialog erscheint sowohl beim Verschieben eines Tckets in der Kanban-Ansicht als auch beim Ändern der Phase im Ticket-Formular. Die Phase und die Notiz werden gemeinsam gespeichert, und die Notiz erscheint als interne Notiz im Chatter des Tickets. Bricht man den Dialog ab, bleibt das Ticket in seiner bisherigen Phase.
+
+Die Einstellung gilt nur für das jeweilige Team. Teilen sich mehrere Teams dieselben Phasen, erscheint der Dialog nur bei Tickets der Teams, die diese Phasen ausgewählt haben.
