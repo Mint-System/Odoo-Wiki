@@ -22,10 +22,16 @@ Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/
 
 ## Beschreibung
 
-Dieses Modul erweitert den Standardbericht _Analyse von Zeiterfassung/Anwesenheiten_ in der Zeiterfassung um drei Felder, welche die jeweiligen Zeiterfassungsstunden nach den Kategorien "abrechenbar", "nicht abrechenbar" oder "intern" zusammenfassen. 
+Dieses Modul erweitert den Standardbericht _Analyse von Zeiterfassung/Anwesenheiten_ in der Zeiterfassung um Felder, welche die Zeiterfassungsstunden nach den Kategorien "abrechenbar", "nicht abrechenbar", "Kulanz" oder "intern" zusammenfassen. Zusätzlich gibt es das Feld "Total abrechenbar" (abrechenbar + nicht abrechenbar) sowie zu jeder Kategorie den Anteil in Prozent an den gesamten Zeiterfassungsstunden.
 
 Die Gruppierung erfolgt anhand der folgenden Kriterien:
 
-- Mit Verkaufsauftrag und `timesheet_invoice_type` != "nicht abrechenbar" > "abrechenbar" 
-- Mit Verkaufsauftrag und `timesheet_invoice_type` == "nicht abrechenbar" > "nicht abrechenbar" 
-- Ohne Verkaufsauftrag > "intern"
+- Mit Verkaufsauftragsposition und `timesheet_invoice_type` != "nicht abrechenbar" > "abrechenbar"
+- Mit Verkaufsauftragsposition, `timesheet_invoice_type` == "nicht abrechenbar" und Produkt mit interner Referenz ungleich "KUL" > "nicht abrechenbar"
+- Mit Verkaufsauftragsposition, `timesheet_invoice_type` == "nicht abrechenbar" und Produkt mit interner Referenz "KUL" > "Kulanz"
+- Ohne Verkaufsauftragsposition > "intern"
+
+!!! warning
+	Hinweis: Zeiterfassungen auf Verkaufsauftragspositionen mit Preis 0 gelten als "nicht abrechenbar" (Modul `sale_timesheet_billable_price`).
+
+Die Prozentwerte werden aus den Summen berechnet und nicht als Durchschnitt der Tageswerte. So stimmen sie auch bei einer Gruppierung nach Woche, Monat oder Mitarbeitenden.
