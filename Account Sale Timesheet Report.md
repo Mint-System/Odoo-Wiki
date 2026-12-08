@@ -36,4 +36,4 @@ Derselbe Bericht wird an die Rechnung angehängt, sofern die Rechnung mit Zeiter
 
 ### Arbeitsrapport für Verkaufsauftrag erstellen
 
-Mit dieser Erweiterung können Sie einen Arbeitsrapport direkt auf der Rechnung drucken. Navigieren Sie zu einer Rechnung via _Rechnungsstellung > Kunden > Rechnungen_ und klicken Sie auf _Drucken > Arbeitsrapport_.
+Der Arbeitsrapport kann ebenfalls direkt auf einem Verkaufsauftrag gedruckt werden, zum Beispiel um dem Kunden vor der Rechnungsstellung die geleisteten Stunden zu zeigen. Navigieren Sie zu einem Verkaufsauftrag via _Verkauf > Aufträge > Aufträge_ und klicken Sie auf _Drucken > Arbeitsrapport_. Der Bericht enthält alle Zeiterfassungseinträge, die mit den Auftragspositionen verknüpft sind, unabhängig davon, ob sie bereits verrechnet wurden. Die Einträge sind nach Auftragsposition gruppiert, und die Auftragsübersicht zeigt pro Position die bestellten, verrechneten und verbleibenden Stunden.
