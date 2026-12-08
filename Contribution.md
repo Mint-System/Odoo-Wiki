@@ -110,8 +110,6 @@ Output:
 !!! warning
     Warnung
 
-### Badges
-
 #### Umbenannt
 
 Wenn eine App umbenannt wurde verwenden diesen marker:
@@ -161,7 +159,7 @@ Wenn die Funktion der App Teil einer anderen App geworden ist, können Sie diese
 Wenn die App Teil von Odoo war und neu von der OCA verwaltet wird, können Sie diese wie folgt markieren:
 
 ```
-!!! warning
+!!! tip
     Seit <Badge type="info" text="Odoo19" vertical="middle" />  wird diese App von der OCA verwaltet.
 ```
 
