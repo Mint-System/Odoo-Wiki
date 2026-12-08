@@ -1,9 +1,14 @@
 ---
 title: Mitgliedschaft
 description: Mitglieder und Mitgliedschaften verwalten.
+forge: github.com
 kind: howto
+name: membership
+partner: OCA
 prev: ./
-partner: Odoo S.A.
+repo: OCA/vertical-association
+versions:
+  - '19.0'
 ---
 
 # Mitgliedschaft
@@ -12,7 +17,11 @@ partner: Odoo S.A.
 
 {{ $frontmatter.description }}
 
-Technischer Name: `membership`
+Technischer Name: {{ $frontmatter.name }}\
+Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/tree/${$frontmatter.versions[0]}/${$frontmatter.name}`">https://{{ $frontmatter.forge }}/{{ $frontmatter.repo }}/tree/{{ $frontmatter.versions[0] }}/{{ $frontmatter.name }}</a>
+
+!!! warning
+    Seit <Badge type="info" text="Odoo19" vertical="middle" />  wird diese App von der OCA verwaltet.
 
 ## Konfiguration
 
