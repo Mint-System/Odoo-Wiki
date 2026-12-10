@@ -22,4 +22,4 @@ Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/
 
 ## Beschreibung
 
-Stellt eine HTTP-Route `/keycloak/session` bereit, um aus einem Keycloak JWT-Token ein Session Cookie für Odoo zu erstellen.
+Stellt eine HTTP-Route `/keycloak/session` bereit, um aus einem Keycloak JWT-Token ein Session Cookie für Odoo zu erstellen. Odoo validiert das JWT-Token mit Keycloak JWKS-Endpoint.
