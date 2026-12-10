@@ -2,7 +2,7 @@
 title: Project Update List
 description: Mehrere Projektaktualisierungen aus Listen-Ansicht vorbereiten.
 kind: howto
-partner: Mint-System
+partner: Mint System
 prev: ./project
 forge: github.com
 repo: Mint-System/Odoo-Apps-Project

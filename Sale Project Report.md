@@ -2,7 +2,7 @@
 title: Sale Project Report
 description: Adds project report for sold and recorded hours analysis.
 kind: howto
-partner: Mint-System
+partner: Mint System
 prev: ./sale
 forge: github.com
 repo: Mint-System/Odoo-Apps-Sale-Workflow
@@ -18,8 +18,7 @@ name: sale_project_report
 {{ $frontmatter.description }}
 
 Technischer Name: {{ $frontmatter.name }}\
-Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/tree/${$frontmatter.versions[0]}/${$frontmatter.name}`">https://{{ $frontmatter.forge }}/{{ $frontmatter.repo }}/tree/{{ $frontmatter.versions[0] }}/{{ $frontmatter.name }}</a><!--\
-Runboat: <a v-bind:href="`https://runboat.odoo-community.org/builds?repo=${$frontmatter.repo}`">https://runboat.odoo-community.org/builds?repo={{ $frontmatter.repo }}</a>-->
+Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/tree/${$frontmatter.versions[0]}/${$frontmatter.name}`">https://{{ $frontmatter.forge }}/{{ $frontmatter.repo }}/tree/{{ $frontmatter.versions[0] }}/{{ $frontmatter.name }}</a>
 
 ## Beschreibung
 
@@ -36,8 +35,6 @@ Der Bericht zeigt eine Stundenübersicht für Projekte mit folgenden Feldern:
 | Anteil freigegebene von geplanten Stunden      | Prozentsatz freigegebene von geplanten Stunden                                                    |
 | Anteil Zeiterfassung von freigegebenen Stunden | Prozentsatz Zeiterfassungsstunden von freigegebenen Stunden                                       |
 | Anteil Zeiterfassung von geplanten Stunden     | Prozentsatz Zeiterfassungsstunden von geplanten Stunden                                           |
-|                                                |                                                                                                   |
-
 
 
 

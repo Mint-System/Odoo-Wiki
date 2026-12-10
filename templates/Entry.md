@@ -73,6 +73,7 @@ const repoMap = {
     "Odoo-Apps-Purchase-Workflow",
     "Odoo-Apps-Sale-Workflow",
     "Odoo-Apps-Sale-Reporting",
+    "Odoo-Apps-Server-Auth",
     "Odoo-Apps-Server-Tools",
     "Odoo-Apps-Social",
     "Odoo-Apps-Spreadsheet",
@@ -111,8 +112,7 @@ if (repoMap[org_name] && repoMap[org_name].length > 0) {
 this.variables.repo_name = repo_name;
 ```
 Technischer Name: {{ $frontmatter.name }}\
-Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/tree/${$frontmatter.versions[0]}/${$frontmatter.name}`">https://{{ $frontmatter.forge }}/{{ $frontmatter.repo }}/tree/{{ $frontmatter.versions[0] }}/{{ $frontmatter.name }}</a><!--\
-Runboat: <a v-bind:href="`https://runboat.odoo-community.org/builds?repo=${$frontmatter.repo}`">https://runboat.odoo-community.org/builds?repo={{ $frontmatter.repo }}</a>-->
+Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/tree/${$frontmatter.versions[0]}/${$frontmatter.name}`">https://{{ $frontmatter.forge }}/{{ $frontmatter.repo }}/tree/{{ $frontmatter.versions[0] }}/{{ $frontmatter.name }}</a>
 
 ## Beschreibung
 

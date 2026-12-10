@@ -7,6 +7,8 @@ views:
     order:
       - file.name
       - prev
+      - extensions
+      - section
     sort:
       - property: tags
         direction: DESC

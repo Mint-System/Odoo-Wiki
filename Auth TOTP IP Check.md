@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: auth_totp_ip_check
 partner: Mint System
-prev: ./settings
+prev: ./settings-login
 repo: Mint-System/Odoo-Apps-Server-Tools
 title: Auth TOTP IP Check
 versions:

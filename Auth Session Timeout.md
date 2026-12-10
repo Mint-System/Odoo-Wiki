@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: auth_session_timeout
 partner: OCA
-prev: ./settings
+prev: ./settings-login
 repo: OCA/server-auth
 title: Inactive Sessions Timeout
 versions:

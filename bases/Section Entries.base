@@ -8,6 +8,7 @@ views:
       - file.name
       - prev
       - versions
+      - section
     sort:
       - property: tags
         direction: DESC

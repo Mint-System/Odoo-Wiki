@@ -8,8 +8,9 @@ prev: ./base
 forge: github.com
 repo: Mint-System/Odoo-Apps-Server-Tools
 versions:
-  - '18.0'
+  - "18.0"
 name: home_font_color
+partner: Mint System
 ---
 
 # Home Font Color

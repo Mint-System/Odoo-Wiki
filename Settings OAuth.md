@@ -16,12 +16,13 @@ partner: Mint System
 
 ## Erweiterungen
 
-| Erweiterung                                             | Beschreibung                                   |
-| ------------------------------------------------------- | ---------------------------------------------- |
-| [Auth OAuth Keycloak](Auth%20OAuth%20Keycloak)          | Ermöglich Keycloak Integration mit Odoo OAuth. |
-| [Auth OIDC](Auth%20OIDC.md)                             | Login mit OpenID Connect Provider.             |
-| [Odoo Microsoft Account](Odoo%20Microsoft%20Account.md) | Login mit Microsoft-Account.                   |
-| [Microsoft Entra Base](Microsoft%20Entra%20Base.md)     | Microsoft Entra OAuth Provider.                                               |
+| Erweiterung                                               | Beschreibung                                             |
+| --------------------------------------------------------- | -------------------------------------------------------- |
+| [Auth OAuth Keycloak](Auth%20OAuth%20Keycloak)            | Ermöglich Keycloak Integration mit Odoo OAuth.           |
+| [Auth OAuth Multi Token](Auth%20OAuth%20Multi%20Token.md) | Unterstützung für mehrere Geräteabhängigke OAuth-Tokens. |
+| [Auth OIDC](Auth%20OIDC.md)                               | Login mit OpenID Connect Provider.                       |
+| [Microsoft Entra Base](Microsoft%20Entra%20Base.md)       | Microsoft Entra OAuth Provider.                          |
+| [Odoo Microsoft Account](Odoo%20Microsoft%20Account.md)   | Login mit Microsoft-Account.                             |
 
 ## Konfiguration
 
