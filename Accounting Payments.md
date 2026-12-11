@@ -102,6 +102,9 @@ Zur Speicherung der QR-IBAN gibt es auf dem Bankkonto ein entsprechendes Feld. N
 
 Zeigen Sie eine Rechnung via _Buchhaltung > Kunden > Rechnungen_ an und öffnen Sie den Tab _Weitere Informationen_. Im Feld _Payment QR-code_ ist die Methode zur Generierung des QR-Codes festgelegt.
 
+!!!tip
+	Weitere Informationen zur [QR-Rechnung](Explanation%20QR-Bill.md) finden Sie im eigenen Artikel.
+
 ## Lieferanten
 
 ### Ausgehende Zahlung erfassen
