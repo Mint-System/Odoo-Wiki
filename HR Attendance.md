@@ -43,7 +43,6 @@ extensions: true
 !!! tip
     Odoo unterscheidet zwischen Anwesenheits- und Projektzeit. Die Zeiterfassung für Anwesenheit erfolgt mit der App Anwesenheiten. Für das Erfassen der Projektzeit nutzt man die App Zeiterfassung.
 
-
 ![](attachments/Anwesenheiten%20An-%20und%20Abmelden.png)
 
 ## Konfiguration
