@@ -45,6 +45,7 @@ Website: <https://www.odoo.com/de_DE/app/purchase>
 | [Purchase Sale Order Analytic Account](Purchase%20Sale%20Order%20Analytic%20Account.md)             | Kostenstelle von verlinkten Verkaufsauftrag auf Bestellung übertragen.                    |
 | [Purchase Stock Sale Owner](Purchase%20Stock%20Sale%20Owner.md)                                     | Eigentümer auf Wareneingang aus Verkaufsauftrag zuordnen.                                 |
 | [Purchase Tags](Purchase%20Tags.md)                                                                 | Einkaufsbestellungen mit Stichwörter.                                                     |
+| [Product Supplierinfo Import](Product%20Supplierinfo%20Import.md)                                   | Import von Lieferantenpreisliste aus Excel-Datei.                                         |
 | [Purchase order lines with discounts](Purchase%20order%20lines%20with%20discounts.md)               | Rabatte auf Einkaufspositionen festlegen.                                                 |
 
 ## Produkte
