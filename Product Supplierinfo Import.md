@@ -27,5 +27,5 @@ Mit dieser Erweiterung kann man Lieferantenpreislisten aus einer Excel-Datei imp
 
 ## Verwendung
 
-Aktivieren Sie beim Lieferanten im Tab "Verkauf & Einkauf" die Option _Für Preislistenimport verwenden_. Anschliessend unter _Einkauf > Konfiguration > Lieferantenpreislisten_ auf _Upload_ klicken, die Excel-Datei auswählen und "Import" klicken. Lieferant und Währung (CHF) sind vorausgefüllt und können angepasst werden. Nach dem Import zeigt eine Meldung die Anzahl erstellter und aktualisierter Preise sowie nicht gefundene Artikelnummern an. Danach wird die Liste der importierten Preise geöffnet.
+Aktivieren Sie beim Lieferanten im Tab "Verkauf & Einkauf" die Option _Für Preislistenimport verwenden_. Anschliessend unter _Einkauf > Konfiguration > Lieferantenpreislisten_ auf _Hochladen_ klicken, die Excel-Datei auswählen und _Importieren_ klicken. Lieferant und Währung (CHF) sind vorausgefüllt und können angepasst werden. Nach dem Import zeigt eine Meldung die Anzahl erstellter und aktualisierter Preise sowie nicht gefundene Artikelnummern an. Danach wird die Liste der importierten Preise geöffnet.
 
