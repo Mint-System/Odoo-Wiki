@@ -5,7 +5,7 @@ kind: howto
 name: sale_timesheet_report_group_invoice_type
 partner: Mint System
 prev: ./sale-timesheet
-repo: Mint-System/Odoo-Apps-Sale-Workflow
+repo: Mint-System/Odoo-Apps-Sale-Reporting
 title: Sale Timesheet Report Group Invoice Type
 versions:
   - '18.0'

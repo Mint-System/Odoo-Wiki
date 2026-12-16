@@ -3,7 +3,7 @@ title: Auth Disable Password Login
 description: Schaltet das Login mit Passwort für einen User aus.
 kind: howto
 partner: Mint System
-prev: ./settings
+prev: ./settings-login
 forge: github.com
 repo: Mint-System/Odoo-Apps-Server-Tools
 versions:

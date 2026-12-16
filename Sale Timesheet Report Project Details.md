@@ -5,7 +5,7 @@ kind: howto
 name: sale_timesheet_report_project_details
 partner: Mint System
 prev: ./sale-timesheet
-repo: Mint-System/Odoo-Apps-Sale-Workflow
+repo: Mint-System/Odoo-Apps-Sale-Reporting
 title: Sale Timesheet Report Project Details
 versions:
   - '18.0'

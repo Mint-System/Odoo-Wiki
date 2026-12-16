@@ -21,7 +21,7 @@ partner: Mint System
 
 # Odoo Wiki
 
-[![.github/workflows/deploy-docs.yml](https://github.com/Mint-System/Odoo-Wiki/actions/workflows/deploy-docs.yml/badge.svg)](https://github.com/Mint-System/Odoo-Wiki/actions/workflows/deploy-docs.yml) [![matrix-badge](https://matrix.to/img/matrix-badge.svg)](https://matrix.to/#/#allgemein:mint-system.ch)
+[![deploy-docs](https://github.com/Mint-System/Odoo-Wiki/actions/workflows/deploy-docs.yml/badge.svg)](https://github.com/Mint-System/Odoo-Wiki/actions/workflows/deploy-docs.yml) [![matrix-badge](https://matrix.to/img/matrix-badge.svg)](https://matrix.to/#/#allgemein:mint-system.ch)
 
 Das Odoo Wiki beschreibt die Funktionen von [Odoo](https://www.odoo.com) aus zwei Sichten. In den [Anwendungsfälle](Use%20Cases.md) werden konkrete Anwendungsfälle in Odoo umgesetzt und mit den **HowTos** wird die Konfiguration und Verwendung von Odoo vermittelt.
 
@@ -223,12 +223,6 @@ Web-Kampagnen und E-Mails verfolgen.
 
 Setzen Sie das Marketing auf Autopilot.
 
-### [Mitgliedschaft](Membership.md)
-
-[![icons_odoo_membership](attachments/icons_odoo_membership.png)](Membership.md)
-
-Mitglieder und Mitgliedschaften verwalten.
-
 ### [Notizen](Note.md)
 
 [![icons_odoo_note](attachments/icons_odoo_note.png)](Note.md)
@@ -425,12 +419,6 @@ Verfolgen Sie die Zeit, prognostizieren Sie die Produktivität.
 
 Die folgenden HowTos beschreiben spezialisierte Funktionen von Odoo.
 
-### [Brand](Brand.md)
-
-[![](attachments/icons_odoo_brand.png)](Brand.md)
-
-Mehrere Marken für ihr Unternehmen präsentieren.
-
 ### [Certificate Planner](Certificate%20Planner.md)
 
 [![icon_odoo_certificate_planer](attachments/icon_odoo_certificate_planer.png)](Certificate%20Planner.md)
@@ -484,6 +472,18 @@ Software verkaufen und lizenzieren.
 [![icons_odoo_sale_subscription](attachments/icons_odoo_sale_subscription.png)](Management%20System.md)
 
 Odoo for Management Systems (ISO, IEC, BS, EASA).
+
+### [Marke](Brand.md)
+
+[![](attachments/icons_odoo_brand.png)](Brand.md)
+
+Mehrere Marken für ihr Unternehmen präsentieren.
+
+### [Mitgliedschaft](Membership.md)
+
+[![icons_odoo_membership](attachments/icons_odoo_membership.png)](Membership.md)
+
+Mitglieder und Mitgliedschaften verwalten.
 
 ### [ONLYOFFICE](ONLYOFFICE.md)
 

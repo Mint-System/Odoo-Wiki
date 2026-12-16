@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: auth_oauth_multi_token
 partner: OCA
-prev: ./settings
+prev: ./settings-oauth
 repo: OCA/server-auth
 title: OAuth Multi Token
 versions:

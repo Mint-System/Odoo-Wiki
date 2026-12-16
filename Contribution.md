@@ -110,9 +110,9 @@ Output:
 !!! warning
     Warnung
 
-### Veraltete Inhalte
+#### Umbenannt
 
-**Umbenannt**: Wenn eine App umbenannt wurde verwenden diesen marker:
+Wenn eine App umbenannt wurde verwenden diesen marker:
 
 ```
 !!! warning
@@ -120,7 +120,9 @@ Output:
     #DEPRECATED
 ```
 
-**Ersetzt**: Wenn eine App ersetzt wurde, können Sie diese wie folgt markieren:
+#### Ersetzt
+
+Wenn eine App ersetzt wurde, können Sie diese wie folgt markieren:
 
 ```
 !!! warning
@@ -128,7 +130,9 @@ Output:
     #DEPRECATED
 ```
 
-**Integriert**: Wenn die Funktion der App Teil von Odoo geworden ist, können Sie diese wie folgt markieren:
+#### Integriert
+
+Wenn die Funktion der App Teil von Odoo geworden ist, können Sie diese wie folgt markieren:
 
 ```
 !!! warning
@@ -136,7 +140,9 @@ Output:
     #DEPRECATED
 ```
 
-**Abgelöst**: Wenn die Funktion der App Teil einer anderen App geworden ist, können Sie diese wie folgt markieren:
+#### Abgelöst
+
+Wenn die Funktion der App Teil einer anderen App geworden ist, können Sie diese wie folgt markieren:
 
 ```
 !!! warning
@@ -146,6 +152,15 @@ Output:
 !!! warning
     Diese Funktion wurde Teil von [Project Menu].
     #DEPRECATED
+```
+
+#### Losgelöst
+
+Wenn die App Teil von Odoo war und neu von der OCA verwaltet wird, können Sie diese wie folgt markieren:
+
+```
+!!! tip
+    Seit <Badge type="info" text="Odoo19" vertical="middle" />  wird diese App von der OCA verwaltet.
 ```
 
 ### Bilder

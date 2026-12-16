@@ -19,5 +19,5 @@ views:
       - property: tags
         direction: DESC
     columnSize:
-      file.name: 269
+      file.name: 429
       note.prev: 188
