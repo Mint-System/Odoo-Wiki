@@ -105,10 +105,6 @@ Legen Sie auf dem Datenmodell diese _Datensatzregeln_ fest:
 **Objekt**: `hr.applicant`\
 **Domain**: `[('user_id','=',user.id)]`
 
-<!--
-Fügen Sie die Gruppe *Verantwortlich* im Tab *Vererbt* von *Personalbeschaffung / Personalsachbearbeiter* hinzu. Damit ist sichergestellt, dass jeweils nur eine Option in den Einstellung augewählt werden kann.
--->
-
 Legen Sie auf einer Stelle einen Benutzer als _Verantwortlich_ fest. Jene Benutzer mit der Berechtigung _Verantwortlich_ sehen nur noch ihre Stellen und Bewerbungen.
 
 ![](attachments/Personalbeschaffung%20Verantwortlich.png)
