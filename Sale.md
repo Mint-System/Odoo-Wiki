@@ -32,6 +32,7 @@ Website: <https://www.odoo.com/de_DE/app/sales>
 | Erweiterung                                                                                       | Beschreibung                                                                  |
 | ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | [Sale Automatic Workflow](Sale%20Automatic%20Workflow.md)                                         | Verkaufsprozess automatisieren.                                               |
+| [Sale Certificate Report](Sale%20Certificate%20Report.md)                                         | Erstellt ein Analysezertifikat aus einem Verkaufsauftrag.                     |
 | [Sale Company Currency](Sale%20Company%20Currency.md)                                             | Total der Verkaufsaufträge in Unternehmenswährung.                            |
 | [Sale Force Invoiced](Sale%20Force%20Invoiced.md)                                                 | Markieren Sie den Verkaufsauftrag als abgerechnet.                            |
 | [Sale Invoice Policy](Sale%20Invoice%20Policy.md)                                                 | Abrechnungsregel auf Produkt und Angebot festlegen.                           |
@@ -68,11 +69,11 @@ Website: <https://www.odoo.com/de_DE/app/sales>
 | [Sale Product Set Layout](Sale%20Product%20Set%20Layout.md)                                       | Produktset mit Notizen und Abschnitten.                                       |
 | [Sale Product Set Search](Sale%20Product%20Set%20Search.md)                                       | Produktset anhand Name und Referenz suchen.                                   |
 | [Sale Product Set](Sale%20Product%20Set.md)                                                       | Produktsets definieren und einfach hinzufügen.                                |
+| [Sale Project Report](Sale%20Project%20Report.md)                                                 | Stundenübersicht für Projekte                                                 |
 | [Sale Restricted Qty Default](Sale%20Restricted%20Qty%20Default.md)                               | Mindestbestellmenge eines Produkts als Default im Webshop festlegen.          |
 | [Sale Restricted Qty](Sale%20Restricted%20Qty.md)                                                 | Mindest- und Maximalbestellmenge für Produkte festlegen.                      |
 | [Sale Start End Dates](Sale%20Start%20End%20Dates.md)                                             | Fügt dem Verkaufsauftrag ein Start- und Enddatum hinzu.                       |
 | [Sale Triple Discount](Sale%20Triple%20Discount.md)                                               | Mehrere Rabatte auf der Auftragsposition.                                     |
-| [Sale Project Report](Sale%20Project%20Report.md)                                                 | Stundenübersicht für Projekte                                                 |
 
 
 ## Produkte
