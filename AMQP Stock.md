@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: amqp_base
 partner: Mint System
-prev: ./stock
+prev: ./amqp-base
 repo: Mint-System/Odoo-Apps-Stock-Logistics-Workflow
 title: AMQP Stock
 versions:

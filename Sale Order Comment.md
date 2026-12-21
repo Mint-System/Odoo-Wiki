@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_order_comment
 partner: Mint System
-prev: ./sale-blanket-order
+prev: ./sale
 repo: Mint-System/Odoo-Apps-Sale-Workflow
 title: Sale Order Comment
 versions:

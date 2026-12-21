@@ -40,7 +40,7 @@ Website: <https://www.odoo.com/de_DE/app/inventory>
 | [Stock Aggregated Move Line](Stock%20Aggregated%20Move%20Line.md)                             | Zugriff auf Lieferung in aggregierten Zeilen.                                                               |
 | [Stock Aggregated Move Lines Description](Stock%20Aggregated%20Move%20Lines%20Description.md) | Beschreibungsfeld auf aggregierten Zeilen anzeigen.                                                         |
 | [Stock Barcode Packaging](Stock%20Barcode%20Packaging.md)                                     | Verpackung auf Strichcode-Vorgang anzeigen.                                                                 |
-| [Stock Critical Forecast Link Replenish](Stock%20Critical%20Forecast%20Link%20Replenish)      | Aktionsdatum berücksichtigt aktive Bestandsregeln von Produkten.                                            |
+| [Stock Critical Forecast Link Replenish](Stock%20Critical%20Forecast%20Link%20Replenish.md)      | Aktionsdatum berücksichtigt aktive Bestandsregeln von Produkten.                                            |
 | [Stock Critical Forecast Promised Agreed](Stock%20Critical%20Forecast%20Promised%20Agreed.md) | Erweitert den Bericht mit Mengen aus Rahmenauftrag und Kaufvertrag.                                         |
 | [Stock Critical Forecast](Stock%20Critical%20Forecast.md)                                     | Kritisches Datum für gelieferte Produkte und Komponenten in der Fertigung anzeigen.                         |
 | [Stock Delivery Note](Stock%20Delivery%20Note.md)                                             | Notiz auf Lieferschein.                                                                                     |
@@ -64,7 +64,7 @@ Website: <https://www.odoo.com/de_DE/app/inventory>
 | [Stock Picking Invoice Link](Stock%20Picking%20Invoice%20Link.md)                             | Verlinkt Rechnungen und Transfers.                                                                          |
 | [Stock Picking MRP Production Assign](Stock%20Picking%20MRP%20Production%20Assign.md)         | Reservierung für Make-To-Order Aufträge gleichzeitig durchführen.                                           |
 | [Stock Picking MRP Production Done](Stock%20Picking%20MRP%20Production%20Done.md)             | Lieferung mit Fertigungsauftrag gleichzeitig abschliessen.                                                  |
-| [Stock Picking Notes](Stock%20Picking%20Notes)                                                | Zusätzliche Notizfelder auf dem Transfer, die beim Bestätigen eines Verkaufsauftrags kopiert werden.        |
+| [Stock Picking Notes](Stock%20Picking%20Notes.md)                                                | Zusätzliche Notizfelder auf dem Transfer, die beim Bestätigen eines Verkaufsauftrags kopiert werden.        |
 | [Stock Picking Progress](Stock%20Picking%20Progress.md)                                       | Fortschrittsanzeige für Transfer.                                                                           |
 | [Stock Picking Responsible](Stock%20Picking%20Responsible.md)                                 | Verantwortliche Person des Verkaufsauftrags wird auf die Lieferung kopiert.                                 |
 | [Stock Picking Split And Validate](Stock%20Picking%20Split%20And%20Validate.md)               | Übertragung und Validierung von Produkten in eigenen Transfer.                                              |

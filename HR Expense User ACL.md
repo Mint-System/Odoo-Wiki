@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: hr_expense_user_acl
 partner: Mint System
-prev: ./contacts
+prev: ./hr-expense
 repo: Mint-System/Odoo-Apps-HR
 title: HR Expense User ACL
 versions:

@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: auth_signup_firstname
 partner: Mint System
-prev: ./web
+prev: ./portal
 repo: Mint-System/Odoo-Apps-Website
 title: Auth Signup Firstname
 versions:

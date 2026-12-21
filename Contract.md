@@ -2,6 +2,7 @@
 description: Wiederholende Verträge verwalten und automatisch verrechnen.
 forge: github.com
 kind: howto
+extensions: true
 name: contract
 partner: OCA
 prev: ./
@@ -31,12 +32,12 @@ Repository: <a v-bind:href="`https://${$frontmatter.forge}/${$frontmatter.repo}/
 | Erweiterung                                                         | Beschreibung                                                  |
 | ------------------------------------------------------------------- | ------------------------------------------------------------- |
 | [Contract Format Date Marker](Contract%20Format%20Date%20Marker.md) | Datum aus Vertragszeile in Rechnung anzeigen und formatieren. |
-| [Contract Invoice Cash Rounding Default](Contract%20Invoice%20Cash%20Rounding%20Default.md) | Bargeldrundungsmethode setzen für Rechnungen aus Verträgen.   |                                      |                                                               |
+| [Contract Invoice Cash Rounding Default](Contract%20Invoice%20Cash%20Rounding%20Default.md) | Bargeldrundungsmethode setzen für Rechnungen aus Verträgen.   |
 | [Contract Sale Generation](Contract%20Sale%20Generation.md)         | Aus wiederholenden Verträge Verkaufsangebote generieren.      |
 | [Contract Sale](Contract%20Sale.md)                                 | Zugriff auf Verträge für Verkaufsmitarbeitende.               |
 | [Product Contract](Product%20Contract.md)                           | Verknüpfung von Verkaufsaufträgen mit Kundenverträgen (OCA).  |
 | [Subscription OCA](Subscription%20OCA.md)                           | OCA-Alternative für Abonnemente.                              |
-| [Subscription OCA Section](Subscription%20OCA%20Section.md)         | Notizen und Abschnitte für Abonnements-Posten.
+| [Subscription OCA Section](Subscription%20OCA%20Section.md)         | Notizen und Abschnitte für Abonnements-Posten.               |
 
 ## Verwendung
 

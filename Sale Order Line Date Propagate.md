@@ -5,7 +5,7 @@ forge: github.com
 kind: howto
 name: sale_order_line_date_propagate
 partner: Mint System
-prev: ./sale
+prev: ./delivery
 repo: Mint-System/Odoo-Apps-Sale-Workflow
 title: Sale Order Line Date Propagate
 versions:

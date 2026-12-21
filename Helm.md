@@ -3,7 +3,7 @@ description: Helm-Repos und Charts deployen.
 forge: github.com
 kind: howto
 name: helm
-prev: ./mint-cloud
+prev: ./kubernetes
 repo: Mint-System/Odoo-Apps-Kubernetes
 title: Helm
 versions:

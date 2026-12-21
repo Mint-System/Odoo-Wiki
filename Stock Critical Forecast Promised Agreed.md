@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: stock_critical_forecast_promised_agreed
 partner: Mint System
-prev: ./stock-critical-forecast
+prev: ./stock
 repo: Mint-System/Odoo-Apps-Stock-Logistics-Workflow
 title: Stock Critical Forecast Promised Agreed
 versions:

@@ -3,7 +3,7 @@ title: Partner Color Codes
 description: Kontakte mit Farben und Stichwörter markieren.
 kind: howto
 partner: Mint System
-prev: ./accounting
+prev: ./contacts
 ---
 
 # Partner Color Codes

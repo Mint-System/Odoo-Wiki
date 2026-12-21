@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: hr_holidays_calendar_department
 partner: Mint System
-prev: ./hr
+prev: ./hr-holidays
 repo: Mint-System/Odoo-Apps-HR
 title: HR Holidays Calendar Department
 versions:

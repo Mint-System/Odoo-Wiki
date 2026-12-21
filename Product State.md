@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: product_state
 partner: OCA
-prev: ./manufacture
+prev: ./product
 repo: OCA/product-attribute
 title: Product Sequence
 versions:

@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: product_type_description2
 partner: Mint System
-prev: ./manufacture
+prev: ./product
 repo: Mint-System/Odoo-Apps-Product-Attribute
 title: Secondary Product Type Description
 versions:

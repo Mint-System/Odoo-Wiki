@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: mail_tracking_mailgun
 partner: OCA
-prev: ./discuss
+prev: ./mass-mailing
 repo: OCA/mail
 title: Mail Tracking Mailgun
 versions:

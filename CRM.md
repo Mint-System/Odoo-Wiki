@@ -26,7 +26,7 @@ Website: <https://www.odoo.com/de_DE/app/crm>
 | [Calendar CRM Link](Calendar%20CRM%20Link.md)                     | Events mit Chancen verlinken.                          |
 | [Calendar Partner Link](Calendar%20Partner%20Link.md)             | Events mit Kontakten verknüpfen.                       |
 | [Partner Link](Partner%20Link.md)                                 | Verlinke Kontakte mit anderen Kontakten.               |
-| [Partner Multi Relation](Partner%20Multi%20Relation)              | Beziehungen zwischen Kontakten definieren.             |
+| [Partner Multi Relation](Partner%20Multi%20Relation.md)              | Beziehungen zwischen Kontakten definieren.             |
 | [Sale CRM Note](Sale%20CRM%20Note.md)                             | Notiz von Lead auf Angebot übertragen.                 |
 | [Sale CRM Ref](Sale%20CRM%20Ref.md)                               | Name von Lead als Referenz für Angebot übertragen.     |
 | [Sale Partner Link](Sale%20Partner%20Link.md)                     | Verkaufsaufträge mit Kontakten verlinken.              |

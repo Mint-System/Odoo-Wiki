@@ -3,7 +3,7 @@ title: Auth Keycloak Session
 description: Übersetzt Keycloak Token zu Odoo Session.
 kind: howto
 partner: Mint-System
-prev: ./settings-login
+prev: ./settings-oauth
 forge: github.com
 repo: Mint-System/Odoo-Apps-Server-Auth
 versions:

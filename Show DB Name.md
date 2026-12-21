@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: show_db_name
 partner: Mint System
-prev: ./base
+prev: ./settings
 repo: Mint-System/Odoo-Apps-Server-Tools
 title: Show DB Name
 versions:

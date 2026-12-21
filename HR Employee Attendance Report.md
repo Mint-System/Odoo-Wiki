@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: hr_employee_attendance_report
 partner: Mint System
-prev: ./hr-holidays
+prev: ./hr-attendance
 repo: Mint-System/Odoo-Apps-HR
 title: HR Employee Attendance Report
 versions:

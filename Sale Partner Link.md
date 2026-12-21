@@ -2,7 +2,7 @@
 title: Sale Partner Link
 description: Verkaufsaufträge mit Kontakten verlinken.
 kind: howto
-prev: ./contacts
+prev: ./crm
 forge: github.com
 repo: Mint-System/Odoo-Apps-Partner-Contact
 versions:

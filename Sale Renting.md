@@ -2,6 +2,7 @@
 title: Vermietung
 description: Vereint Lagerverwaltung, Terminplanung und Verträge damit Sie den Überblick behalten.
 kind: howto
+extensions: true
 prev: ./
 partner: Odoo S.A.
 ---

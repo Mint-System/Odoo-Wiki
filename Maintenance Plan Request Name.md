@@ -3,7 +3,7 @@ description: Name von Wartungsplan in Wartungsanfrage übernehmen
 forge: github.com
 kind: howto
 name: maintenance_plan_request_name
-prev: ./manufacture
+prev: ./maintenance
 repo: Mint-System/Odoo-Apps-Manufacture
 title: Maintenance Plan Request Name
 versions:

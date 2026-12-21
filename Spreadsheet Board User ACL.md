@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: spreadsheet_board_user_acl
 partner: Mint System
-prev: ./dashboards
+prev: ./spreadsheet
 repo: Mint-System/Odoo-Apps-Spreadsheet
 title: Spreadsheet Board User ACL
 versions:

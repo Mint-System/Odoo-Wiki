@@ -30,5 +30,5 @@ extensions: true
 | [Website Kubectl Mint Cloud](Website%20Kubectl%20Mint%20Cloud.md)       | Mint Cloud Website-Cluster-Daten.            |
 | [Website Kubectl](Website%20Kubectl.md)                                 | Kubernetes Cluster auf Website präsentieren. |
 | [Website Sale Helm](Website%20Sale%20Helm.md)                           | Services über Webshop verkaufen.             |
-| [kubectl](kubectl)                                                      | Kubernetes-Konfigurationen verwalten.        |
+| [kubectl](kubectl.md)                                                      | Kubernetes-Konfigurationen verwalten.        |
 

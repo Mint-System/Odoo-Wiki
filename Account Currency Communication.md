@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: account_currency_communication
 partner: Mint System
-prev: /.invoicing
+prev: ./invoicing
 repo: Mint-System/Odoo-Apps-Account-Invoicing
 title: Account Currency Communication
 versions:

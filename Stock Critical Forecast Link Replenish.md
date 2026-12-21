@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: stock_critical_forecast_link_replenish
 partner: Mint System
-prev: ./stock-critical-forecast
+prev: ./stock
 repo: Mint-System/Odoo-Apps-Stock-Logistics-Workflow
 title: Stock Critical Forecast Link Replenish
 versions:

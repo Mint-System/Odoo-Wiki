@@ -3,7 +3,7 @@ description: Bei Verkauf ein Helm-Release installieren.
 forge: github.com
 kind: howto
 name: sale_helm
-prev: ./mint-cloud
+prev: ./kubernetes
 repo: Mint-System/Odoo-Apps-Kubernetes
 title: Sale Helm
 versions:

@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_order_partner_pricelist
 partner: Mint System
-prev: ./subscription
+prev: ./sale
 repo: Mint-System/Odoo-Apps-Sale-Workflow
 title: Sale Order Partner Pricelist
 versions:

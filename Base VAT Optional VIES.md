@@ -3,7 +3,7 @@ title: Base VAT Optional VIES
 description: Resultat der VIES-Prüfung speichern.
 kind: howto
 partner: OCA
-prev: ./database
+prev: ./contacts
 forge: github.com
 repo: OCA/account-financial-tools
 versions:

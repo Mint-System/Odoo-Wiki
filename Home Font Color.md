@@ -4,7 +4,7 @@ description: Schriftfarbe auf dem Odoo-Starbildschirm festlegen
 kind: howto
 tags:
   - Mint-System
-prev: ./base
+prev: ./settings
 forge: github.com
 repo: Mint-System/Odoo-Apps-Server-Tools
 versions:

@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: account_sale_timesheet_report
 partner: Mint System
-prev: ./accounting
+prev: ./invoicing
 repo: Mint-System/Odoo-Apps-Account-Financial-Reporting
 title: Account Sale Timesheet Report
 versions:

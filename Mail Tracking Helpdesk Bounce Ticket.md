@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: mail_tracking_helpdesk_bounce_ticket
 partner: Mint System
-prev: ./discuss
+prev: ./mass-mailing
 repo: Mint-System/Odoo-Apps-Server-Tools
 title: Mail Tracking Helpdesk Bounce Ticket
 versions:

@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_order_line_date
 partner: OCA
-prev: ./sale
+prev: ./delivery
 repo: OCA/sale-workflow
 title: Sale Order Line Date
 versions:

@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_order_delivery_note
 partner: Mint System
-prev: ./sale
+prev: ./delivery
 repo: Mint-System/Odoo-Apps-Sale-Workflow
 title: Sale Order Delivery Note
 versions:

@@ -3,7 +3,7 @@ title: MuK REST API for Odoo
 description: Stellt eine REST API für den Odoo Server bereit.
 kind: howto
 partner: Mint System
-prev: ./iot
+prev: ./development
 ---
 
 # MuK REST API for Odoo

@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: base_vat_required_vies
 partner: Mint System
-prev: ./database
+prev: ./contacts
 repo: Mint-System/Odoo-Apps-Server-Tools
 title: Base VAT Required VIES
 versions:

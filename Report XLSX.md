@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: report_xlsx
 partner: OCA
-prev: ./apps
+prev: ./development
 repo: OCA/reporting-engine
 title: Report XLSX
 versions:

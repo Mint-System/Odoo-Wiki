@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: hr_holidays_user_acl
 partner: Mint System
-prev: ./contacts
+prev: ./hr
 repo: Mint-System/Odoo-Apps-HR
 title: HR Holidays User ACL
 versions:

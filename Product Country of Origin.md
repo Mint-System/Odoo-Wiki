@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: product_country_of_origin
 partner: Mint System
-prev: ./manufacture
+prev: ./product
 repo: Mint-System/Odoo-Apps-Product-Attribute
 title: Product Country of Origin
 versions:

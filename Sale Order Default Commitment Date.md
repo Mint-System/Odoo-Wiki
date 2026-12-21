@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_order_default_commitment_date
 partner: Mint System
-prev: ./sale
+prev: ./delivery
 repo: Mint-System/Odoo-Apps-Sale-Workflow
 title: Sale Order Default Commitment Date
 versions:

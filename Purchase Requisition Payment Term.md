@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: purchase_requisition_payment_term
 partner: OCA
-prev: ./purchase
+prev: ./purchase-requisition
 repo: Mint-System/Odoo-Apps-Purchase-Workflow
 title: Purchase Requisition Payment Term
 versions:

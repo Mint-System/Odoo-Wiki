@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_stock_picking_note
 partner: OCA
-prev: ./sale
+prev: ./delivery
 repo: OCA/sale-workflow
 title: Sale Stock Picking Note
 versions:

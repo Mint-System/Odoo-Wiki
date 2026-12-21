@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: account_invoice_overdue_reminder
 partner: OCA
-prev: ./accounting
+prev: ./invoicing
 repo: OCA/credit-control
 title: Overdue Invoice Reminder
 versions:

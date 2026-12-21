@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: product_packaging_parent
 partner: Mint System
-prev: ./stock
+prev: ./product
 repo: Mint-System/Odoo-Apps-Product-Attribute
 title: Product Packaging Parent
 versions:

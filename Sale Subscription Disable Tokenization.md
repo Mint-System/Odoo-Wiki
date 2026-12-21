@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_subscription_disable_tokenization
 partner: Mint System
-prev: ./website-sale
+prev: ./subscription
 repo: Mint-System/Odoo-Apps-Sale-Workflow
 title: Sale Subscription Disable Tokenization
 versions:

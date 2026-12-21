@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: account_ebics_batch
 partner: Thirdparty
-prev: ./accounting
+prev: ./ebics
 repo: Noviat/account_ebics
 title: EBICS Files batch import
 versions:

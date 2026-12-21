@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: survey_question_type_nps
 partner: OCA
-prev: ./accounting
+prev: ./survey
 repo: OCA/survey
 title: Survey Question Type NPS
 versions:

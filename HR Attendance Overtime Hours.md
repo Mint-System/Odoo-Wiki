@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: hr_attendance_overtime_hours
 partner: Mint System
-prev: ./hr-holidays
+prev: ./hr-attendance
 repo: Mint-System/Odoo-Apps-HR
 title: HR Attendance Overtime Hours
 versions:

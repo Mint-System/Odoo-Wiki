@@ -2,6 +2,7 @@
 title: Datenmanagement
 description: Importieren und Exportieren Sie alle Odoo Daten.
 kind: howto
+extensions: true
 prev: ./
 partner: Mint System
 section: false

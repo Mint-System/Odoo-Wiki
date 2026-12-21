@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: account_move_line_date_order
 partner: Mint System
-prev: ./order-positions
+prev: ./accounting
 repo: Mint-System/Odoo-Apps-Account-Invoicing
 title: Account Move Line Date Order
 versions:

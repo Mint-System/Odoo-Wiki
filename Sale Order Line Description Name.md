@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: sale_order_line_description_name
 partner: Mint System
-prev: ./sale-order-line-description
+prev: ./sale
 repo: Mint-System/Odoo-Apps-Sale-Workflow
 title: Sale Order Line Description Name
 versions:

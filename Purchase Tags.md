@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: purchase_tag
 partner: OCA
-prev: ./purchase-requisition
+prev: ./purchase
 repo: OCA/purchase-workflow
 title: Purchase Tags
 versions:

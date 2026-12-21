@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: home_background_image
 partner: Mint System
-prev: ./base
+prev: ./settings
 repo: Mint-System/Odoo-Apps-Server-Tools
 title: Home Backround Image
 versions:

@@ -3,7 +3,7 @@ title: HR Holidays Attendance Overtime
 description: Erlaubt eine Trennung von Überstunden und Überzeit.
 kind: howto
 partner: Mint System
-prev: ./hr
+prev: ./hr-holidays
 forge: github.com
 repo: Mint-System/Odoo-Apps-HR
 versions:

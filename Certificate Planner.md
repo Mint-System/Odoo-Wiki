@@ -2,6 +2,7 @@
 description: Anleitung zur Odoo-App Certificate Planner.
 forge: github.com
 kind: howto
+extensions: true
 name: ''
 partner: Mint System
 prev: ./

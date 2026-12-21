@@ -3,7 +3,7 @@ title: Spesen Aktionen
 description: Aktionen für Spesen App einrichten.
 kind: howto
 section: true
-prev: ./hr-attendance
+prev: ./hr-expense
 partner: Mint System
 ---
 

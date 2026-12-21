@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: fleet_hr_vehicle_request
 partner: Mint System
-prev: ./hr
+prev: ./fleet
 repo: Mint-System/Odoo-Apps-HR
 title: Fleet HR Vehicle Request
 versions:

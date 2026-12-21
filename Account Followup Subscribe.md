@@ -4,7 +4,7 @@ forge: github.com
 kind: howto
 name: account_followup_subscribe
 partner: Mint System
-prev: ./accounting-followup
+prev: ./invoicing-followup
 repo: Mint-System/Odoo-Apps-Account-Invoicing
 title: Account Followup Subscribe
 versions:

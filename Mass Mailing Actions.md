@@ -3,7 +3,7 @@ title: E-Mail-Marketing Aktionen
 description: Arbeitsflüsse in E-Mail-Marketing automatisieren.
 kind: howto
 section: true
-prev: ./mass_mailing
+prev: ./mass-mailing
 partner: Mint System
 ---
 

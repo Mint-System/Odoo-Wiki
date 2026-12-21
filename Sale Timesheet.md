@@ -2,6 +2,7 @@
 title: Verkauf Zeiterfassung
 description: Dienstleistungen mit Verkauf, Projekt und Zeiterfassung abwickeln.
 kind: howto
+extensions: true
 section: true
 prev: ./sale
 partner: Mint System

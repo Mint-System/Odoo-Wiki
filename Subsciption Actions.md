@@ -3,7 +3,7 @@ title: Abonnement Aktionen
 description: Arbeitsflüsse für Abonnemente automatisieren.
 kind: howto
 section: true
-prev: ./sale
+prev: ./subscription
 partner: Mint System
 ---
 
