@@ -63,6 +63,7 @@ Website: <https://www.odoo.com/de_DE/app/sales>
 | [Sale Order Project Key](Sale%20Order%20Project%20Key.md)                                         | Angebotsname aus verlinkter Projektnummer generieren.                         |
 | [Sale Order Ref](Sale%20Order%20Ref.md)                                                           | Interne Referenz für Verkaufsauftrag festlegen.                               |
 | [Sale Order Sale Partner](Sale%20Order%20Sale%20Partner.md)                                       | Verkaufsadresse auf Verkaufsauftrag festlegen.                                |
+| [Sale Order Sale Partner Default](Sale%20Order%20Sale%20Partner%20Default.md)                     | Defaultwert für Verkaufsadresse auf Verkaufsauftrag festlegen.                |
 | [Sale Order Template Notes](Sale%20Order%20Template%20Notes.md)                                   | Notizen auf Angebotsvorlage.                                                  |
 | [Sale Partner Incoterm](Sale%20Partner%20Incoterm.md)                                             | Standardlieferbedingungen für Kunden.                                         |
 | [Sale Partner Shipping Group](Sale%20Partner%20Shipping%20Group.md)                               | Zugriffsgruppe für die Lieferadresse bei Verkaufsaufträgen und Rechnungen.    |
